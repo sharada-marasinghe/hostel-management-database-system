@@ -28,7 +28,7 @@ Built with **LibreOffice Base** using an embedded **HSQLDB** relational database
 - [Getting Started & Installation](#-getting-started--installation)
 - [GitHub Upload Guide](#-github-upload-guide)
 - [Repository File Structure](#-repository-file-structure)
-- [Author & Academic Details](#-author--academic-details)
+- [Author](#-author)
 
 ---
 
@@ -325,8 +325,8 @@ WHERE "Status" = 'Occupied';
 ### Opening the Project
 1. **Clone or Download** the repository to your local computer:
    ```bash
-   git clone https://github.com/<your-username>/<your-repo-name>.git
-   cd <your-repo-name>
+   git clone https://github.com/sharada-marasinghe/hostel-management-database-system.git
+   cd hostel-management-database-system
    ```
 2. Double-click **`Hostel_DB_01909.odb`** to open it directly in LibreOffice Base.
 3. **Explore Components:**
@@ -357,8 +357,8 @@ git commit -m "feat: initial commit for Hostel Management Database System"
 # 5. Rename default branch to main
 git branch -M main
 
-# 6. Add your GitHub remote URL (replace with your repository link)
-git remote add origin https://github.com/<your-username>/Hostel-Management-Database.git
+# 6. Add your GitHub remote URL
+git remote add origin https://github.com/sharada-marasinghe/hostel-management-database-system.git
 
 # 7. Push the code to GitHub
 git push -u origin main
@@ -384,12 +384,12 @@ git push -u origin main
 
 ---
 
-## 🎓 Author & Academic Details
+## 👨‍💻 Author
 
+- **Author:** [Sharada Marasinghe](https://github.com/sharada-marasinghe)
 - **Project:** Hostel Management Database System
-- **Database File:** `Hostel_DB_01909.odb`
-- **Student ID / Suffix:** `01909`
-- **Tool / Environment:** LibreOffice Base & Embedded HSQLDB
+- **Database Engine:** LibreOffice Base & Embedded HSQLDB
+- **GitHub Repository:** [hostel-management-database-system](https://github.com/sharada-marasinghe/hostel-management-database-system)
 
 ---
 
