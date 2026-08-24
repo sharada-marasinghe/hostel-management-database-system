@@ -1,0 +1,11 @@
+# LibreOffice Base temporary / lock files
+.~lock.*.odb#
+.~lock.*.odt#
+*.lck
+*.log
+*.tmp
+*.bak
+
+# OS specific files
+.DS_Store
+Thumbs.db
